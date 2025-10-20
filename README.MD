@@ -66,10 +66,10 @@ Neo4j, ArangoDB.
 
 Главным критерием нужно выбрать структуру данных, на этой основе можно выделить различные СУБД с моделью распределения:
 
-1. NewSQL - CockroachDB, Google Spanner - Шардирование на основе монотонно возрастающего первичного ключа, Raft
-2. NoSQL (Документы, Ключ-Значение, Графы, Wide-Column): - MongoDB, Couchbase, Neo4j, Apache Cassandra - Peer-to-Peer (P2P) Ring , Consistent Hashing, Шардирование на основе хэша или диапазона от ключа шардирования.
-3. аналитика и обработка больших данных: ClickHouse, Apache Druid - Shared-Nothing с колоночным хранением и распределенными таблицами.
+1. NewSQL - CockroachDB, Google Spanner 
+2. NoSQL (Документы, Ключ-Значение, Графы, Wide-Column): - MongoDB, Couchbase, Neo4j, Apache Cassandra 
+3. аналитика и обработка больших данных: ClickHouse, Apache Druid
 
-Cassandra/ScyllaDB, CockroachDB, ClickHouse - выделю.
+MPP, MapReduce, Stream Processing - хорошая масштабируемость.
 
 ---
